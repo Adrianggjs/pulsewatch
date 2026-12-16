@@ -1,0 +1,22 @@
+# Python / FastAPI
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+backend/data/*.db
+backend/data/*.db-*
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & OS
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+*.log
